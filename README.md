@@ -1,50 +1,113 @@
-# Welcome to your Expo app 👋
+# GuardX AI - Mobile Security App Prototype
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native mobile application prototype built with Expo, featuring AI-powered threat detection, network monitoring, and comprehensive security features.
 
-## Get started
+## 🚀 Quick Start
 
-1. Install dependencies
+### Prerequisites
+- Node.js installed
+- Expo Go app on your phone ([iOS](https://apps.apple.com/app/expo-go/id982107779) | [Android](https://play.google.com/store/apps/details?id=host.exp.exponent))
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Installation & Running
 
 ```bash
-npm run reset-project
+# Install dependencies
+npm install
+
+# Start the development server
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Then scan the QR code with your phone to load the app.
 
-## Learn more
+## 📱 Features
 
-To learn more about developing your project with Expo, look at the following resources:
+- **Onboarding Flow**: AI-powered threat detection introduction
+- **Authentication**: Secure login with biometric support UI
+- **Dashboard**: Real-time safety score and AI insights
+- **Threat Scanner**: Detect malware, keyloggers, and security risks
+- **Network Monitor**: Live network traffic analysis
+- **Family Safety**: Parental controls and child device monitoring
+- **App Permissions**: AI-powered app behavior analysis
+- **Settings**: Account and security preferences
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🎨 Design
 
-## Join the community
+- Dark mode theme optimized for security apps
+- Modern glassmorphic UI components
+- Smooth animations and transitions
+- Professional gradient effects
 
-Join our community of developers creating universal apps.
+## 📂 Project Structure
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```
+GuardxAI/
+├── App.js                  # Main navigation container
+├── src/
+│   ├── constants/
+│   │   └── colors.js      # Theme colors
+│   └── screens/
+│       ├── OnboardingScreen.js
+│       ├── LoginScreen.js
+│       ├── HomeDashboard.js
+│       ├── ScanResultsScreen.js
+│       ├── NetworkScreen.js
+│       ├── FamilyScreen.js
+│       ├── SettingsScreen.js
+│       ├── PermissionsScreen.js
+│       └── ScreenAlertOverlay.js
+├── assets/                 # Images and icons
+└── DEMO_GUIDE.md          # Presentation guide
+```
+
+## 🛠️ Tech Stack
+
+- **Framework**: React Native + Expo
+- **Navigation**: React Navigation
+- **UI**: Custom components with StyleSheet
+- **Icons**: Expo Vector Icons (Ionicons)
+- **Gradients**: expo-linear-gradient
+
+## 📖 Documentation
+
+- [Walkthrough](../brain/walkthrough.md) - Comprehensive implementation guide
+- [Demo Guide](./DEMO_GUIDE.md) - Quick reference for presentations
+
+## 🎯 Navigation Flow
+
+```
+Onboarding → Login → Home Dashboard
+                      ├── Scan Results
+                      ├── Network Monitor
+                      ├── Family Safety
+                      ├── Settings
+                      ├── Permissions
+                      └── Alert Overlay
+```
+
+## 🔧 Available Commands
+
+```bash
+# Start development server
+npx expo start
+
+# Start with cache cleared
+npx expo start -c
+
+# Run on Android
+npx expo start --android
+
+# Run on iOS
+npx expo start --ios
+
+# Run on web
+npx expo start --web
+```
+
+## 📄 License
+
+This is a prototype application for presentation purposes.
+
+---
+
+**Built for tomorrow's presentation** 🎉
